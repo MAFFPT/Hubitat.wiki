@@ -48,3 +48,6 @@ Please note that:
 - Enabling Nuki Bridge "developer mode" (API)
 
   Your Nuki Bridge must have the API (developer mode) enabled, otherwise it will not be possible to integrate it to your HE hub.
+
+##
+[App & drivers installation](https://github.com/MAFFPT/Hubitat/wiki/Nuki-Smart-Lock-2.0-Integration-%23-App-&-drivers-installation)
