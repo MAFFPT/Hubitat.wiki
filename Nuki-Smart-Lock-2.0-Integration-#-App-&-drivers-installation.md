@@ -72,7 +72,7 @@ The Integration app is able to install in a single run an unlimited number of br
 - Since it is necessary to contact Nuki´s servers to do the bridges discovery, an Internet connection must be active to properly run the Integration app - no surprise here, right?
 - The app automatically installs all bridge´s paired devices for a given bridge
 - When requested to install an already installed bridge (reinstall), that bridge and all it's paired devices will be automatically deleted
-- **IMPORTANT:** When a bridge is deleted (and by consequence it's paired devices), all Rule Machines (RM) rules that have reference for the deleted devices are affected, resting useless; this happens because HE uses an internal device id instead of their names and this is a good practice to do so
+- **IMPORTANT:** When a bridge is deleted (and by consequence it's paired devices), all Rule Machines (RM) rules that have reference for the deleted devices are affected, resting useless; this happens because HE uses an internal device id instead of their names
 - The Integration app automatically attributes the names of all Nuki bridges and devices
 - The bridges will be named like this: "Nuki bridge (bridge ID)", being 'bridge ID' the Nuki unique ID for the bridge
 - The devices paired to the bridges will be named using the same name used in the Nuki smartphone app
