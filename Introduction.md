@@ -24,4 +24,4 @@ Well, that’s what at least I hope will happen …
 To keep this documentation short and its maintenance at a minimum level, the "on app" documentation is prioritized. Here you will not find **screenshots**. Not that I do not think they are important - I believe they are. However, as I said, I have prioritized providing the instructions on the app itself. This way I believe I can react to problems and/or user´s needs faster.
 
 ***
-[Introduction to T4HE](https://github.com/markus-li/Hubitat/wiki/Introduction-to-Tasmota-for-Hubitat-Elevation-(T4HE))
+[Organization](https://github.com/MAFFPT/Hubitat/wiki/Organization)
