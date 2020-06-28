@@ -10,7 +10,7 @@
   </tr>
 </table>
 
-# Nuki Smart Lock 2.0<small><sup>&copy;</sup></small> Integration for Hubitat Elevation<small><sup>&copy;</sup></small>
+# Nuki Smart Lock 2.0<small><sup>&reg;</sup></small> Integration for Hubitat Elevation<small><sup>&reg;</sup></small>
 
 
 ## Introduction
