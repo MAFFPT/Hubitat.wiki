@@ -24,4 +24,4 @@ Well, that’s what at least I hope will happen …
 To keep this documentation short and its maintenance at a minimum level, the "on app" documentation is prioritized. Here you will not find **screenshots**. Not that I do not think they are important - I believe they are. However, as I said, I have prioritized providing the instructions on the app itself. This way I believe I can react to problems and/or user´s needs faster.
 
 ***
-Next: [Organization](https://github.com/MAFFPT/Hubitat/wiki/Nuki-Smart-Lock-2.0-Organization)
+Next: [Organization](https://github.com/MAFFPT/Hubitat/wiki/Nuki-Smart-Lock-2.0-Integration-%23-Organization)
