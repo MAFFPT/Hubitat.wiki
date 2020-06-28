@@ -1,7 +1,7 @@
 ## Nuki Smart Lock 2.0
 [Introduction](https://github.com/MAFFPT/Hubitat/wiki/Introduction)\
 [Organization](https://github.com/MAFFPT/Hubitat/wiki/Organization)\
-[Supported devices](https://github.com/MAFFPT/Hubitat/wiki/Supported-devices)\
+[Supported devices](https://github.com/MAFFPT/Hubitat/wiki/Nuki-Smart-Lock-2.0-Integration-%23-Supported-devices)\
 [Installation](https://github.com/markus-li/Hubitat/wiki/T4HE-Installation)\
 [Installing Devices](https://github.com/markus-li/Hubitat/wiki/Installing-Tasmota-Devices-into-Hubitat-Elevation)\
 [Expanded Drivers](https://github.com/markus-li/Hubitat/wiki/Using-Expanded-Drivers)\
