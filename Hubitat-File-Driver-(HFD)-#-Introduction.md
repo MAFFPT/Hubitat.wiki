@@ -1,4 +1,4 @@
-# Hubitat<small><sup>&copy;</sup></small> File Driver (HFD) [BETA]
+# Hubitat<small><sup>&reg;</sup></small> File Driver (HFD) [BETA]
 
 ## Introduction
 
