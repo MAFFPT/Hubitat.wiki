@@ -2,7 +2,7 @@
 
 - **The HDF custom driver must be installed in your HE hub and used to create Virtual Devices (VD), one for each particular file you want to access**
 
-  ### What? A Virtual Device for EACH file that I want to access?
+  ### What!?!? A Virtual Device for EACH file that I want to access?
 
   I am afraid this is **"The Ugly"** part: this is the way it works ... at least for now.
 
