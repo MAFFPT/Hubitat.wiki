@@ -5,5 +5,5 @@
 [Future developments](https://github.com/MAFFPT/Hubitat/wiki/Nuki-Smart-Lock-2.0-Integration-%23-Future-developments)\
 [License](https://github.com/MAFFPT/Hubitat/wiki/Nuki-Smart-Lock-2.0-Integration-%23-License)
 ## Hubitat File Driver (HFD)
-[Introduction](https://github.com/MAFFPT/Hubitat/wiki/Hubitat-File-Driver-(HFD)-%23-Introduction)
+[Introduction](https://github.com/MAFFPT/Hubitat/wiki/Hubitat-File-Driver-(HFD)-%23-Introduction)\
 [Installation](https://github.com/MAFFPT/Hubitat/wiki/Hubitat-File-Driver-(HFD)-%23-Installation)
