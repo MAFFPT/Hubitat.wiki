@@ -16,7 +16,7 @@ Everything expected to work ... working as expected!
 
 ### Version 1.2
 
-- Nuki Opener (done already), Key Fob and Keypad support
+- Nuki Opener (done already at the BETA version), Key Fob and Keypad support
 - If it is possible to detect wich Key Fob and/or user´s Keypad key sequence has been used to unlock the door, it will generate a HE event accordingly
 
 ### Version 2.0
