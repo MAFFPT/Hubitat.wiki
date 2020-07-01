@@ -10,7 +10,7 @@ You have two options to do that: manually or using the amazing **Hubitat Package
 
 This is the easyest way to install all components of this Integration. 
 
-Hubitat Package Manager (HPM) made it easy to install and keep up to date apps and drivers installed using it. It is a very powerful and easy to use tool.
+Hubitat Package Manager (HPM) made it easy to install and keep up to date apps and drivers installed using it. It is a very powerful and easy to use tool and I strongly recommend you to adopt it.
 
 Before using HPM you must ollow the instructions to install HPM itself in your HE hub found [here](https://community.hubitat.com/t/beta-hubitat-package-manager/38016). Then, follow HPM instructions to install these app & drivers.
 
