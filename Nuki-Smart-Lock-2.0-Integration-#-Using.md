@@ -10,5 +10,8 @@ Although I've tried to make some options remarks clear at the drivers' interface
 
 ## Nuki Smart Lock 2.0 driver
 
-- ### **Unlock & unlatch the door when the UNLOCK command is received** option
+- ### "Unlock & unlatch the door when the UNLOCK command is received" option
 
+ This option, when set, instruct the driver to perform an UNLATCH operation when an UNLOCK command is received.
+
+ Thanks to @alexdelprete user of [Hubitat community](https://community.hubitat.com) for this suggestion.
