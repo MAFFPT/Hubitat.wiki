@@ -10,5 +10,5 @@ Although I've tried to make some options remarks clear at the drivers' interface
 
 ## Nuki Smart Lock 2.0 driver
 
-### **Unlock & unlatch the door when the UNLOCK command is received** option
+   ### **Unlock & unlatch the door when the UNLOCK command is received** option
 
