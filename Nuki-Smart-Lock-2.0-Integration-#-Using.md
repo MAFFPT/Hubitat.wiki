@@ -14,4 +14,4 @@ Although I've tried to make some options remarks clear at the drivers' interface
 
    This option, when set, instruct the driver to perform an UNLATCH operation when an UNLOCK command is received.
 
-   Thanks to [@alexdelprete](https://community.hubitat.com/u/alexdelprete/summary) user of [Hubitat community](https://community.hubitat.com) for this suggestion.
+   My thank you to [@alexdelprete](https://community.hubitat.com/u/alexdelprete/summary) user of [Hubitat community](https://community.hubitat.com) for this suggestion.
