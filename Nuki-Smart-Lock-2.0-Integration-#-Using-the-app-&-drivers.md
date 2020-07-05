@@ -1,6 +1,6 @@
 # Using Nuki Smart Lock 2.0 Integration
 
-Although I've tried to make some options remarks clear at the drivers' interfaces, some notes are necessary. Here we go.
+Although I've tried my best to make the app & drivers operation clear at theirs' interfaces, some notes are necessary. Here we go.
 
 ## Nuki Smart Lock 2.0 Integration app
 
@@ -22,4 +22,5 @@ Although I've tried to make some options remarks clear at the drivers' interface
 
    This option, when set, instructs the driver to ignore the **LOCK** command when the door is open or ajar.
 
-   ***NOTE:** The correct operation of this option depends on how well the door open sensor is configured. It is recommended that you periodically check if the door open/close status is properly recognised.
+   ***NOTE:** 
+   - The correct operation of this option depends on how well the door open sensor is configured. It is recommended that you periodically check if the door open/close status is properly recognised.
