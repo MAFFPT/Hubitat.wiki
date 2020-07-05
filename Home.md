@@ -5,4 +5,4 @@
     </td>
   </tr>
 </table>
-#Hubitat Elevation<sup>&reg;</sup> apps & drivers
+Hubitat Elevation<sup>&reg;</sup> apps & drivers
