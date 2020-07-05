@@ -22,5 +22,5 @@ Although I've tried my best to make the app & drivers operation clear at theirs'
 
    This option, when set, instructs the driver to ignore the **LOCK** command when the door is open or ajar.
 
-   ***NOTE:** 
+   **NOTE:** 
    - The correct operation of this option depends on how well the door open sensor is configured. It is recommended that you periodically check if the door open/close status is properly recognised.
