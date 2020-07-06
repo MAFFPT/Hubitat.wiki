@@ -26,8 +26,9 @@ Although I have tried my best to make the app & drivers operation clear at their
 
    This option, when set, instructs the driver to ignore the **LOCK** command when the door is open or ajar.
 
+   Again, my thank you [@alexdelprete](https://community.hubitat.com/u/alexdelprete/summary) user of [Hubitat community](https://community.hubitat.com) for this suggestion. Grazie mille ancora!
 
-   **NOTES:** 
+   **NOTES:**
    - The correct operation of this option depends on how well the door open sensor is configured. It is recommended that you periodically check if the door open/close status is properly recognised.
    - To make it possible to a RM rule to detect when the LOCK command has been ignored, a custom attribute (***commandRejectionReason***) was created and will contain the value ***doorOpened*** when it happens. Also, a log entry (type 'info') will be generated.
    - If the door sensor is not installed and/or is not detected, this option will be ineffective and a log entry (type 'info') will be generated to record it.
