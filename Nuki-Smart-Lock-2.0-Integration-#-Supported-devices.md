@@ -27,12 +27,12 @@ The Nuki bridge is the component of Nuki's solution that will talk to Hubitat El
 
 Follow the Nuki's instructions on how to properly install and configure all your Nuki products. 
 
-These instructions can be found here:
+These setup instructions can be found here:
 
-- [Nuki Brige setup](https://nuki.io/en/support/bridge/)
-- [Nuki Smart Lock 2.0 setup](https://nuki.io/en/support/smart-lock/#sl-features)
-- [Nuki Opener setup](https://nuki.io/en/support/opener/#op-mounting-configuration)
-- [Nuki Keypad setup](https://nuki.io/en/support/keypad/#keypad-mounting)
+- [Nuki Brige](https://nuki.io/en/support/bridge/)
+- [Nuki Smart Lock 2.0](https://nuki.io/en/support/smart-lock/#sl-features)
+- [Nuki Opener](https://nuki.io/en/support/opener/#op-mounting-configuration)
+- [Nuki Keypad](https://nuki.io/en/support/keypad/#keypad-mounting)
 - [Nuki Fob](https://nuki.io/en/support/fob/#fob-setup)
 
 ### Enabling bridge control over your LAN
