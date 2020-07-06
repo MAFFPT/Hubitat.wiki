@@ -1,6 +1,6 @@
 # Using Nuki Smart Lock 2.0 Integration
 
-Although I've tried my best to make the app & drivers operation clear at theirs' interfaces, some notes are necessary. Here we go.
+Although I have tried my best to make the app & drivers operation clear at theirs' interfaces, some notes are necessary. Here we go.
 
 ## Nuki Smart Lock 2.0 Integration app
 
