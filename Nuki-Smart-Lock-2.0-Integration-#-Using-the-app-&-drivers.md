@@ -12,13 +12,13 @@ Although I've tried my best to make the app & drivers operation clear at theirs'
 
 ### Options
 
-- **Unlock & unlatch the door when the UNLOCK command is received** option
+- **Unlock & unlatch the door when the UNLOCK command is received**
 
    This option, when set, instructs the driver to perform an UNLATCH operation when an UNLOCK command is received.
 
    Thank you [@alexdelprete](https://community.hubitat.com/u/alexdelprete/summary) user of [Hubitat community](https://community.hubitat.com) for this suggestion. Grazie mille!
 
-- **Ignores LOCK command when the door is open/ajar** option
+- **Ignores LOCK command when the door is open/ajar**
 
    This option, when set, instructs the driver to ignore the **LOCK** command when the door is open or ajar.
 
