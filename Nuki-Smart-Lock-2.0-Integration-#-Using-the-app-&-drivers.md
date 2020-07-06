@@ -10,7 +10,7 @@ Although I have tried my best to make the app & drivers operation clear at their
 
    This option, when set, instructs this app and all drivers in use (devices) to generate debug information, written in the system log.
 
-   Note that the volume of debug information is *huge* - a testimony of my struggle in developing this integration package, my first ever at the HE environment. It was a truly painful chore that, without the help of Hubitat community would not be possible to accomplish.
+   Note that the volume of debug information is *huge* - a testimony of my struggle in developing this integration package, my first ever at the HE environment. It was a truly painful chore that, without the help of the Hubitat community would not be possible to accomplish. Thank you guys!
 
 ## Nuki Smart Lock 2.0 driver
 
