@@ -20,13 +20,13 @@ Although I have tried my best to make the app & drivers operation clear at their
 
    This option, when set, instructs the driver to perform an UNLATCH operation when an UNLOCK command is received.
 
-   Thank you [@alexdelprete](https://community.hubitat.com/u/alexdelprete/summary) user of [Hubitat community](https://community.hubitat.com) for this suggestion. Grazie mille!
+   Thank you [@alexdelprete](https://community.hubitat.com/u/alexdelprete/summary), user of [Hubitat community](https://community.hubitat.com) for this suggestion. Grazie mille!
 
 - **Ignores LOCK command when the door is open/ajar**
 
    This option, when set, instructs the driver to ignore the **LOCK** command when the door is open or ajar.
 
-   Again, my thank you [@alexdelprete](https://community.hubitat.com/u/alexdelprete/summary) user of [Hubitat community](https://community.hubitat.com) for this suggestion. Grazie mille ancora!
+   Again, my thank you [@alexdelprete](https://community.hubitat.com/u/alexdelprete/summary) for this suggestion too. Grazie mille ancora!
 
    **NOTES:**
    - The correct operation of this option depends on how well the door open sensor is configured. It is recommended that you periodically check if the door open/close status is properly recognised.
