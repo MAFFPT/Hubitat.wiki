@@ -12,7 +12,7 @@ Everything expected to work ... working as expected!
 
 - Integrate app/drivers to Alexa (done already - I'm a little bit ansious to see things working)
 - Enhance security using hashed bridge´s token option instead of a plain text one
-- Omit the bridge´s token in the debug log (for secutity concerns)
+- Omit the bridge´s token in the debug log (for secutity concerns) - done too!
 
 ### Version 1.2
 
