@@ -47,4 +47,4 @@ Please note that:
   
 - Enabling Nuki Bridge "developer mode" (API)
 
-  Your Nuki Bridge must have the API (developer mode) enabled, otherwise it will not be possible to integrate it to your HE hub.
+  Your Nuki Bridge must have the "HTTP API" option enabled, otherwise it will not be possible to integrate it to your HE hub.
