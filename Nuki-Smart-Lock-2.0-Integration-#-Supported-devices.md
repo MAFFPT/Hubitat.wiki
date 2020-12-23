@@ -45,6 +45,6 @@ Please note that:
 
   The app & drivers does not support dynamic IP addresses. So, you must dedicate a fixed IP address for your Nuki bridge either at your Nuki Bridge or at your Wi-Fi router.
   
-- Enabling Nuki Bridge "developer mode" (API)
+- Enabling Nuki Bridge "HTTP API" option
 
   Your Nuki Bridge must have the "HTTP API" option enabled, otherwise it will not be possible to integrate it to your HE hub.
