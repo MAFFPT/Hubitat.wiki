@@ -1,8 +1,8 @@
-# Using Nuki Smart Lock 2.0 Integration
+# Using Nuki Smart Lock Integration
 
 Although I have tried my best to make the app & drivers operation clear at theirs' interfaces, some notes are necessary. Here we go.
 
-## Nuki Smart Lock 2.0 Integration app
+## Nuki Smart Lock Integration app
 
 ### Options
 
@@ -12,7 +12,7 @@ Although I have tried my best to make the app & drivers operation clear at their
 
    Note that the volume of debug information is *huge* - a testimony of my struggle in developing this integration package, my first ever at the HE environment. It was a truly painful chore that, without the help of the Hubitat community would not be possible to accomplish. Thank you guys!
 
-## Nuki Smart Lock 2.0 driver
+## Nuki Smart Lock driver
 
 ### Options
 
