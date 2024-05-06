@@ -11,12 +11,12 @@ Everything expected to work ... working as expected!
 ### Version 1.1
 
 - Integrate app/drivers to Alexa (done already - I'm a little bit ansious to see things working)
-- Enhance security using hashed bridge´s token option instead of a plain text one
+- Enhance security using hashed bridge´s token option instead of a plain text one - done!
 - Omit the bridge´s token in the debug log (for secutity concerns) - done too!
 
 ### Version 1.2
 
-- Nuki Opener (done already at the BETA version), Key Fob and Keypad support
+- Nuki Opener, Key Fob and Keypad support
 - If it is possible to detect wich Key Fob and/or user´s Keypad key sequence has been used to unlock the door, it will generate a HE event accordingly
 
 ### Version 2.0
