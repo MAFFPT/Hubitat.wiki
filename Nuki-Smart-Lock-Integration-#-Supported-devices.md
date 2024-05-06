@@ -4,7 +4,7 @@ So far, the following Nuki products are supported by the app/drivers:
 
 * Nuki Bridge (firmware version ??? and above)
 * Nuki Opener (firmware version ??? and above)
-* Nuki Smart Lock 2.0 (firmware version ??? and above)
+* Nuki Smart Lock versions 2.0/3.0/4.0 (firmware version ??? and above)
 
 **NOTES**
 
@@ -18,7 +18,7 @@ However, if the community express a desire to see these app/drivers working with
 
 The integration of the Nuki Smart Lock into your Hubitat Elevation requires that you have previously installed and configured at least the following Nuki's products:
 
-- Nuki Smart Lock 2.0
+- Nuki Smart Lock 2.0/3.0/4.0
 - Nuki Bridge
 
 The Nuki bridge is the component of Nuki's solution that will talk to Hubitat Elevation (HE) hub. So, if you do not have one yet and still wants to control your Nuki Smart Lock with your HE hub, please purchase one.
@@ -30,7 +30,7 @@ Follow the Nuki's instructions on how to properly install and configure all your
 These setup instructions can be found here:
 
 - [Nuki Brige](https://nuki.io/en/support/bridge/)
-- [Nuki Smart Lock 2.0](https://nuki.io/en/support/smart-lock/#sl-features)
+- [Nuki Smart](https://nuki.io/en/support/smart-lock/#sl-features)
 - [Nuki Opener](https://nuki.io/en/support/opener/#op-mounting-configuration)
 - [Nuki Keypad](https://nuki.io/en/support/keypad/#keypad-mounting)
 - [Nuki Fob](https://nuki.io/en/support/fob/#fob-setup)
